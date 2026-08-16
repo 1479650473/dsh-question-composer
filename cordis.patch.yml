@@ -1,0 +1,8 @@
+# dsh-question-composer bundle patch: mount the enhanced question composer.
+# `name` is the package name, resolved through the profile's node_modules.
+# The client half loads immediately (platform: web) and registers the
+# conversation.composer low-priority slot above the stock question surface
+# (dsh-client-ui-user-questions).
+- insert:
+    - id: question-composer
+      name: dsh-question-composer
